@@ -1,7 +1,7 @@
 {
   "name": "@kay/komponents",
-  "version": "1.6.0",
-  "license": "SEE LICENSE IN LICENSE.CNPLv7+.md",
+  "version": "1.7.0",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "k <site@juke.fr>",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
