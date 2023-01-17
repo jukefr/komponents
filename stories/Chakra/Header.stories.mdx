@@ -1,0 +1,82 @@
+import { Canvas, Meta, Story } from '@storybook/addon-docs';
+
+import { within, userEvent, waitFor } from '@storybook/testing-library';
+
+import { expect } from '@storybook/jest';
+
+import { Header } from '../../src/Chakra/Header';
+import { ColorModeToggle } from '../../src/Chakra/ColorModeToggle';
+
+import { Center, Container } from '@chakra-ui/react';
+
+<Meta title="Chakra/Header" component={Header} />
+
+export const decorator = (Story) => (
+  <Container maxW="container.lg">
+    <Story />
+  </Container>
+);
+
+export const Template = (args) => <Header {...args} />;
+
+# Header
+
+a header component, you can pass it links and icons
+
+<Canvas>
+  <Story
+    name="Default"
+    decorators={[decorator]}
+    args={{
+      title: 'komponents',
+    }}
+  >
+    {Template.bind({})}
+  </Story>
+</Canvas>
+
+<Canvas>
+  <Story
+    name="Links"
+    decorators={[decorator]}
+    args={{
+      title: 'komponents',
+      links: [
+        { text: 'about', target: '_self', href: '#about' },
+        { text: 'search', target: '_self', href: '#search' },
+      ],
+    }}
+  >
+    {Template.bind({})}
+  </Story>
+</Canvas>
+
+<Canvas>
+  <Story
+    name="Icons"
+    decorators={[decorator]}
+    args={{
+      title: 'komponents',
+      icons: [<ColorModeToggle />],
+    }}
+  >
+    {Template.bind({})}
+  </Story>
+</Canvas>
+
+<Canvas>
+  <Story
+    name="All"
+    decorators={[decorator]}
+    args={{
+      title: 'komponents',
+      links: [
+        { text: 'about', target: '_self', href: '#about' },
+        { text: 'search', target: '_self', href: '#search' },
+      ],
+      icons: [<ColorModeToggle />],
+    }}
+  >
+    {Template.bind({})}
+  </Story>
+</Canvas>

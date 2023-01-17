@@ -1,0 +1,23 @@
+import { Meta } from '@storybook/addon-docs';
+
+<Meta title="Introduction" />
+
+# komponents
+
+react compoents (mostly chakra-ui based) that i use all over my react apps
+
+## install
+
+inside the repository you are working in you need to add the namespace `@kay` to be served by my gitlab registry
+
+```bash
+# npm
+$ echo @kay:registry=https://code.eutychia.org/api/v4/packages/npm/ >> .npmrc
+$ npm install @kay/komponents
+```
+
+```bash
+# yarn
+echo \"@kay:registry\" \"https://code.eutychia.org/api/v4/packages/npm/\" >> .yarnrc
+$ yarn add @kay/komponents
+```

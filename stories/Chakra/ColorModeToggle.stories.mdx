@@ -1,0 +1,41 @@
+import { Canvas, Meta, Story } from '@storybook/addon-docs';
+
+import { within, userEvent, waitFor } from '@storybook/testing-library';
+
+import { expect } from '@storybook/jest';
+
+import { ColorModeToggle } from '../../src/Chakra/ColorModeToggle';
+
+import { Center } from '@chakra-ui/react';
+
+<Meta title="Chakra/ColorModeToggle" component={ColorModeToggle} />
+
+export const decorator = (Story) => (
+  <Center m={10}>
+    <Story />
+  </Center>
+);
+
+# ColorModeToggle
+
+This is a simple component to toggle the dark or light mode themes.
+
+<Canvas>
+  <Story name="Default" decorators={[decorator]}>
+    <ColorModeToggle />
+  </Story>
+</Canvas>
+
+<Canvas>
+  <Story
+    name="Toggle Color"
+    decorators={[decorator]}
+    play={async ({ canvasElement }) => {
+      const canvas = within(canvasElement);
+      await waitFor(() => {}, canvas.getByRole('button'));
+      await userEvent.click(canvas.getByRole('button'));
+    }}
+  >
+    <ColorModeToggle />
+  </Story>
+</Canvas>

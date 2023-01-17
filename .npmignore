@@ -1,0 +1,5 @@
+.eslint.js
+.gitlab-ci.yml
+.prettierrc.js
+src
+node_modules
