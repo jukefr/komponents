@@ -31,9 +31,23 @@ This is a simple component to toggle the dark or light mode themes.
     name="Toggle Color"
     decorators={[decorator]}
     play={async ({ canvasElement }) => {
+      await new Promise((resolve) => setTimeout(resolve, 500)); 
       const canvas = within(canvasElement);
-      await waitFor(() => {}, canvas.getByRole('button'));
-      await userEvent.click(canvas.getByRole('button'));
+      await waitFor(() => {}, canvas.getByRole("button"));
+      await userEvent.click(canvas.getByRole("button"));
+      await new Promise((resolve) => setTimeout(resolve, 500));
+      await expect(
+        getComputedStyle(canvas.getByRole("button")).getPropertyValue(
+          "background-color"
+        )
+      ).toBe("rgb(255, 198, 138)");
+      await userEvent.click(canvas.getByRole("button"));
+      await new Promise((resolve) => setTimeout(resolve, 500)); 
+      await expect(
+        getComputedStyle(canvas.getByRole("button")).getPropertyValue(
+          "background-color"
+        )
+      ).toBe("rgb(214, 216, 225)");
     }}
   >
     <ColorModeToggle />

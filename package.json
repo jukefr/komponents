@@ -16,8 +16,8 @@
     "build": "yarn build:install && yarn build:cjs && yarn build:esm",
     "storybook": "start-storybook -p 6006",
     "build-storybook": "build-storybook",
-    "test-storybook": "test-storybook",
-    "test": "npx playwright install && yarn build-storybook && npx -y concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"npx -y http-server storybook-static --port 6006 --silent\" \"npx -y wait-on tcp:6006 && yarn test-storybook -s\""
+    "test-storybook": "test-storybook -s --verbose",
+    "test": "npx playwright install && yarn build && yarn build-storybook && concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"start-storybook --ci -p 6006\" \"wait-port 6006 && test-storybook -s --verbose\""
   },
   "dependencies": {
     "@chakra-ui/icons": "^2.0.2",
@@ -73,6 +73,7 @@
     "axe-playwright": "^1.1.11",
     "babel-jest": "^28.1.1",
     "babel-loader": "^8.2.5",
+    "concurrently": "^7.6.0",
     "eslint": "^8.18.0",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-prettier": "^4.0.0",
@@ -80,6 +81,7 @@
     "eslint-plugin-storybook": "^0.5.13",
     "jest": "27",
     "prettier": "^2.7.1",
-    "typescript": "^4.7.4"
+    "typescript": "^4.7.4",
+    "wait-port": "^1.0.4"
   }
 }
