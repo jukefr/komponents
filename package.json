@@ -46,7 +46,7 @@
     "@babel/plugin-proposal-decorators": "^7.20.13",
     "@babel/plugin-proposal-export-default-from": "^7.18.10",
     "@chakra-ui/storybook-addon": "^4.0.16",
-    "@chakra-ui/utils": "^2.0.2",
+    "@chakra-ui/utils": "^2.0.14",
     "@next/bundle-analyzer": "^13.1.6",
     "@next/eslint-plugin-next": "^13.1.6",
     "@playwright/test": "^1.30.0",

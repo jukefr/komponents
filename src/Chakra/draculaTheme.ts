@@ -6,7 +6,7 @@ const config: ThemeConfig = {
   initialColorMode: 'system',
 };
 // 3. extend the theme
-export const draculaTheme = extendTheme({
+export const draculaTheme: any = extendTheme({
   config,
   colors: {
     gray: {
