@@ -1,6 +1,6 @@
 {
   "name": "@kay/komponents",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "license": "SEE LICENSE IN LICENSE",
   "author": "k <site@juke.fr>",
   "main": "dist/cjs/index.js",
@@ -62,7 +62,7 @@
     "@storybook/jest": "^0.0.10",
     "@storybook/manager-webpack5": "^6.5.16",
     "@storybook/mdx2-csf": "^0.0.4",
-    "@storybook/react": "^6.5.9",
+    "@storybook/react": "^6.5.16",
     "@storybook/test-runner": "^0.9.3",
     "@storybook/testing-library": "^0.0.13",
     "@types/node": "^18.11.18",
