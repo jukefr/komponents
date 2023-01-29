@@ -1,6 +1,6 @@
 {
   "name": "@kay/komponents",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "license": "SEE LICENSE IN LICENSE",
   "author": "k <site@juke.fr>",
   "main": "dist/cjs/index.js",
