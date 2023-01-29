@@ -7,13 +7,17 @@ import { expect } from '@storybook/jest';
 import { Header } from '../../src/Chakra/Header';
 import { ColorModeToggle } from '../../src/Chakra/ColorModeToggle';
 
-import { Center, Container } from '@chakra-ui/react';
+import { Center, Container, ChakraProvider } from '@chakra-ui/react';
+
+import { draculaTheme } from '../../src/Chakra/draculaTheme';
 
 <Meta title="Chakra/Header" component={Header} />
 
 export const decorator = (Story) => (
   <Container maxW="container.lg">
-    <Story />
+    <ChakraProvider theme={draculaTheme}>
+      <Story />
+    </ChakraProvider>
   </Container>
 );
 

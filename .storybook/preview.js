@@ -8,7 +8,7 @@ export const parameters = {
       date: /Date$/,
     },
   },
-  chakra: {
-    theme: draculaTheme,
-  },
+  // chakra: {
+  //   theme: draculaTheme,
+  // },
 };

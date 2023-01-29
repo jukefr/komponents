@@ -10,7 +10,7 @@ module.exports = {
     '@storybook/addon-interactions',
     '@storybook/addon-a11y',
     '@storybook/addon-storysource',
-    '@chakra-ui/storybook-addon',
+    // '@chakra-ui/storybook-addon', // borke with latest version of chakra
     '@a110/storybook-expand-all',
   ],
   framework: '@storybook/react',
