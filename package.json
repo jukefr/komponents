@@ -1,6 +1,6 @@
 {
   "name": "@kay/komponents",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "license": "SEE LICENSE IN LICENSE",
   "author": "k <site@juke.fr>",
   "main": "dist/cjs/index.js",
@@ -10,15 +10,15 @@
     "dist"
   ],
   "scripts": {
-    "build:install": "yarn",
+    "build:install": "pnpm i",
     "build:cjs": "tsc --module commonjs --target es6 --outDir dist/cjs",
     "build:esm": "tsc --module es6 --target es6 --outDir dist/esm",
-    "build": "yarn build:install && yarn build:cjs && yarn build:esm",
+    "build": "pnpm build:install && pnpm build:cjs && pnpm build:esm",
     "storybook": "start-storybook -p 6006",
     "build-storybook": "build-storybook",
     "test-storybook": "test-storybook -s --verbose",
-    "test": "npx playwright install && yarn build && yarn build-storybook && concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"start-storybook --ci -p 6006\" \"wait-port 6006 && test-storybook -s --verbose\"",
-    "tested-upgrade": "ncu -du --doctorTest 'yarn test'"
+    "test": "npx playwright install && pnpm build && pnpm build-storybook && concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"start-storybook --ci -p 6006\" \"wait-port 6006 && test-storybook -s --verbose\"",
+    "tested-upgrade": "ncu -du --doctorTest 'pnpm test'"
   },
   "dependencies": {
     "@chakra-ui/icons": "^2.0.17",

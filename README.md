@@ -1,10 +1,9 @@
 # [komponents](https://code.juke.fr/kay/komponents)
-common react components reused in my projects komponents.comfy.center
-
+common react components reused in my projects demo on juke.fr/komponents/
 ## install
 
 ```bash
-# npm
+# npm/pnpm
 $ echo @kay:registry=https://code.juke.fr/api/packages/kay/npm/ >> .npmrc
 $ npm install @kay/komponents
 ```
@@ -21,14 +20,18 @@ $ yarn add @kay/komponents
 
 the latest "automatic" (me copying over sftp manually) storybook is always on [juke.fr/komponents/](https://juke.fr/komponents/)
 
+## development
+
+all of the commands assume you have `pnpm` installed so either switch all of these for `npm run` or `yarn` or just install `pnpm`
+
 ### test suite
 
 playwright is used for testing
 
 ```bash
-$ yarn test:setup # only needed once to download the browsers
+$ pnpm test:setup # only needed once to download the browsers
 
-$ yarn test
+$ pnpm test
 ```
 
 playwright is cool because it gives you traces with screenshots you can go through step by step so yeah
@@ -38,47 +41,12 @@ playwright is cool because it gives you traces with screenshots you can go throu
 the test suite can be used with npm-check-updates to mass upgrade the node modules and make sure stuff still (at least somewhat) works
 
 ```bash
-$ yarn tested-upgrade
+$ pnpm tested-upgrade
 ```
 
 it will upgrade all the packages then run the test and do them one by one incrementally if that fails and not do any of the ones that makes the tests fail
 
 
-
-## License
-
-Most all of my work is now licensed under **a modified** [CC-BY-NC-SA 4.0 AFEdit](https://code.juke.fr/kay/license/raw/branch/main/LICENSE) plus accounting for states existing in our world on top of capitalism.
-
-This is a weird choice for code right?
-
-Here are a few key reasons:
-- my definition of "open" involves being able to share and modify, you are able to do such things, just not make money off of it, or oppress people
-- my definition of "free" involves being able to share and modify, you are able to do such things, not just make money off of it, or oppressing people
-
-So no, amongst other things, this list is not exhaustive,
-- you cannot have somebody work on my tool and redistribute it to your employees
-- you cannot resell copies of this because in this age distribution is not done with floppy disks and the internet is a thing
-- you cannot use it to generate revenue yourself
-- you cannot use it to "generate value" in a capitalistic sense
-- you cannot use it in any military capacity
-- you cannot use it in any law enforcement capacity
-- you cannot use it in any state backed capacity
-- you cannot use it in any surveillance capacity
-- you cannot use it if you represent the interests of a state
-- you cannot use it to oppress, spy, control in any capacity
-- you cannot use it to injure, harm, kill, whether physically or psychologically
-
-You can, however,
-- change it to do whatever you please
-- share it to anyone you please with attribution and under the same license
-- use it as much as you please
-- and probably a bunch of other cool things that are possible outside of a capitalistic, imperialistic frame of reference that permeates the tech scene
-
-Most of the "arguments" for how "free" and "open" source licenses are done still to this day stem from archaic concepts that might not even be relevant these days and I fail to see the issue with this license not being "interoperable" with a bunch of what I deem to be "bad" licenses, as they all allow for commercial usage.
-
-I also will not make any attempts to monetize these works and will at most ever offer the possibility to donate to me directly if you enjoy what I do.
-
-Thank you that is all.
 
 ## Development
 
@@ -90,10 +58,10 @@ $ git clone https://code.juke.fr/kay/komponents.git
 
 ## Contributing
 
-More to come later.
+Feel free to contact via the email bellow with a patch or anything.
 
 ### Issues
-Open new issues by mailing [eutychia.gitlab+komponents-issue@gmail.com](mailto:eutychia.gitlab+komponents-issue@gmail.com)
+Open new issues by mailing [issues+komponents@juke.fr](mailto:issues+komponents@juke.fr)
 
 ---
 beep boop
