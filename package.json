@@ -1,6 +1,6 @@
 {
   "name": "@kay/komponents",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "license": "SEE LICENSE IN LICENSE",
   "author": "k <site@juke.fr>",
   "main": "dist/cjs/index.js",
@@ -17,8 +17,8 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "test-storybook": "test-storybook -s --verbose",
-    "test": "pnpm build && pnpm build-storybook && concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"storybook dev --ci -p 6006\" \"wait-port 6006 && test-storybook -s --verbose\"",
-    "tested-upgrade": "ncu -du --doctorTest 'pnpm test'"
+    "test": "pnpm build && pnpm build-storybook && concurrently -k -s first -n \"SB,TEST\" -c \"magenta,blue\" \"http-server storybook-static --port 6006\" \"wait-port 6006 && test-storybook -s --verbose\"",
+    "tested-upgrade": "ncu -du --doctorTest 'pnpm test' --doctorInstall 'pnpm i'"
   },
   "dependencies": {
     "@chakra-ui/icons": "^2.0.17",
@@ -33,6 +33,7 @@
     "@semantic-release/gitlab": "^10.0.2",
     "@semantic-release/npm": "^9.0.2",
     "framer-motion": "^8.5.4",
+    "http-server": "^14.1.1",
     "next": "^13.1.6",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",

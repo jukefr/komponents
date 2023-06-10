@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 export function ColorModeToggle() {
   const { toggleColorMode } = useColorMode();
   return (
-    <AnimatePresence exitBeforeEnter initial={false} key={'themeToggleBtn'}>
+    <AnimatePresence mode="wait" initial={false} key={'themeToggleBtn'}>
       <motion.div
         style={{ display: 'inline-block' }}
         key={useColorModeValue('light', 'dark')}
