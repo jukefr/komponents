@@ -1,5 +1,6 @@
-# [komponents](https://code.juke.fr/kay/komponents)
-common react components reused in my projects demo on juke.fr/komponents/
+# komponents
+
+Shared React and TypeScript UI component library built on Chakra UI, Framer Motion, and React Three Fiber, documented with Storybook.
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -7,67 +8,36 @@ common react components reused in my projects demo on juke.fr/komponents/
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](https://github.com/jukefr/komponents/blob/main/LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
 
-## install
+## Contents
 
-```bash
-# npm/pnpm
-$ echo @kay:registry=https://code.juke.fr/api/packages/kay/npm/ >> .npmrc
-$ npm install @kay/komponents
-```
+Components live under [`src/Chakra/`](./src/Chakra):
 
-```bash
-# yarn
-echo \"@kay:registry\" \"https://code.juke.fr/api/packages/kay/npm/\" >> .yarnrc
-$ yarn add @kay/komponents
-```
-
-## usage
-
-### demo
-
-the latest "automatic" (me copying over sftp manually) storybook is always on [juke.fr/komponents/](https://juke.fr/komponents/)
-
-## development
-
-### test suite
-
-playwright is used for testing
-
-```bash
-$ npm run test:setup # only needed once to download the browsers
-
-$ npm run test
-```
-
-playwright is cool because it gives you traces with screenshots you can go through step by step so yeah
-
-### tested upgrade
-
-the test suite can be used with npm-check-updates to mass upgrade the node modules and make sure stuff still (at least somewhat) works
-
-```bash
-$ npm run tested-upgrade
-```
-
-it will upgrade all the packages then run the test and do them one by one incrementally if that fails and not do any of the ones that makes the tests fail
-
-
+- `ColorModeToggle.tsx` light/dark mode switch
+- `Header.tsx` navigation header component
+- `draculaTheme.ts` Chakra UI Dracula theme extension
 
 ## Development
 
-To clone the repository locally:
+Requires Node.js and npm.
 
 ```bash
-$ git clone https://code.juke.fr/kay/komponents.git
+git clone https://github.com/jukefr/komponents.git
+cd komponents
+npm install
+npm run storybook
 ```
 
-## Contributing
+Storybook opens on `http://localhost:6006`.
 
-Feel free to contact via the email bellow with a patch or anything.
+### Scripts
 
-### Issues
-Open new issues by mailing [issues+komponents@juke.fr](mailto:issues+komponents@juke.fr)
+| Command | What it does |
+| --- | --- |
+| `npm run storybook` | Run Storybook dev server on port 6006 |
+| `npm run build` | Compile CommonJS (`dist/cjs`) and ESM (`dist/esm`) bundles |
+| `npm run build-storybook` | Build static Storybook site |
+| `npm test` | Build library and Storybook, then run Storybook test runner |
 
----
-beep boop
+## License
 
+GPL-3.0-or-later. See [LICENSE](./LICENSE).
