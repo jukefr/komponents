@@ -1,7 +1,7 @@
 {
   "name": "@kay/komponents",
   "version": "2.0.4",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "GPL-3.0-or-later",
   "author": "k <site@juke.fr>",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
